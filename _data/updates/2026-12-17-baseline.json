@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-17",
+  "kind": "baseline",
+  "pages": {
+    "1": [
+      "**先试 [bento](https://github.com/lhz56/bento)**。用一次排序验证模型能否根据真实执行轨迹纠正解释。创新评分最高的是 [hyperframes](https://github.com/heygen-com/hyperframes)，适合需要反复修改的教学视频。"
+    ]
+  },
+  "projects": [
+    {
+      "id": 1451783733,
+      "repo": "lhz56/bento",
+      "what": "把一个问题变成能逐行运行的动画课",
+      "cat": "交互教育",
+      "stars": 376
+    },
+    {
+      "id": 1203287184,
+      "repo": "Oh-Sheet-Team/oh-sheet",
+      "what": "从录音提取音符，生成可以打印的钢琴谱",
+      "cat": "音乐制作",
+      "stars": 422
+    },
+    {
+      "id": 1177402105,
+      "repo": "heygen-com/hyperframes",
+      "what": "把可编辑的网页动画渲染成视频",
+      "cat": "视频制作",
+      "stars": 108526
+    },
+    {
+      "id": 1253138201,
+      "repo": "StarTrail-org/PixelRAG",
+      "what": "用截图索引找回带图表和版式的原始页面",
+      "cat": "视觉检索",
+      "stars": 11471
+    },
+    {
+      "id": 1141782198,
+      "repo": "jamiepine/voicebox",
+      "what": "在桌面完成语音生成与多语言配音",
+      "cat": "本地语音",
+      "stars": 63034
+    },
+    {
+      "id": 1168481509,
+      "repo": "open-pencil/open-pencil",
+      "what": "在可编辑画布上进行 AI 辅助设计",
+      "cat": "设计工具",
+      "stars": 10770
+    },
+    {
+      "id": 1179413000,
+      "repo": "Narcooo/inkos",
+      "what": "管理长篇故事中的角色、记忆与修订",
+      "cat": "叙事创作",
+      "stars": 11777
+    },
+    {
+      "id": 1185162676,
+      "repo": "InternScience/ResearchClawBench",
+      "what": "在给定工作区评估智能体的科研能力",
+      "cat": "科研评测",
+      "stars": 287
+    },
+    {
+      "id": 1368938383,
+      "repo": "3dneweraai/3d-new-era-ai",
+      "what": "让助手修改户型、家具与室内布局",
+      "cat": "空间设计",
+      "stars": 406
+    },
+    {
+      "id": 1424539377,
+      "repo": "nichochar/ari",
+      "what": "用摄像头让导师看到纸上的解题过程",
+      "cat": "交互教育",
+      "stars": 430
+    }
+  ]
+}
