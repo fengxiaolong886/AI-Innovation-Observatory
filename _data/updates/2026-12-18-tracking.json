@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-18",
+  "kind": "tracking",
+  "pages": {
+    "1": [
+      "**2026-12-18-tracking**　10 个项目中有 4 个默认分支出现新提交。[open-pencil](https://github.com/open-pencil/open-pencil/commit/c67206c77864d0c4cf45d5852e217cc20943f676) 调整了多智能体排队时的超时计时，值得借鉴。HyperFrames 较昨日净增 1,097 Star，约 1.01%。目前只有两次快照，周、月增速未知。"
+    ],
+    "4": [
+      "## 2026-12-18-tracking · 首次跟踪复查",
+      "北京时间 12 月 18 日 08:04 左右采样，按仓库 ID 与 17 日约 08:00 的基准比较。括号为相邻两次快照净变化。10 项均缺少 7 日和 30 日基准，两个周期的 Star 净增、增长率及 Fork 增量均未知。",
+      "|仓库|Star（净增）|Fork（净增）|7日提交 昨→今|作者 昨→今|Issue 开/关|PR 开/关|正式版 / 30日发布|\n|---|---|---|---|---|---|---|---|\n|[bento](https://github.com/lhz56/bento)|380 (+4)|33 (+2)|68→72|2→2|2/3|0/1|未见 / 0|\n|[oh-sheet](https://github.com/Oh-Sheet-Team/oh-sheet)|422 (0)|37 (0)|0→0|0→0|0/0|0/0|未见 / 0|\n|[hyperframes](https://github.com/heygen-com/hyperframes)*|109623 (+1097)|10207 (+73)|≥100→≥100|5→6|2/1|29/68|v0.10.46 / ≥30|\n|[PixelRAG](https://github.com/StarTrail-org/PixelRAG)|11473 (+2)|1039 (-1)|1→4|1→4|0/0|6/4|v0.4.0 / 0|\n|[voicebox](https://github.com/jamiepine/voicebox)|63088 (+54)|8024 (+11)|52→33|8→7|8/6|4/20|v0.7.3 / 6|\n|[open-pencil](https://github.com/open-pencil/open-pencil)*|10812 (+42)|1185 (+3)|≥100→≥100|11→12|10/1|31/58|v0.18.0 / 7|\n|[inkos](https://github.com/Narcooo/inkos)|11792 (+15)|2112 (+2)|1→1|1→1|2/0|1/0|v1.8.0 / 0|\n|[ResearchClawBench](https://github.com/InternScience/ResearchClawBench)|289 (+2)|31 (0)|0→0|0→0|0/0|1/0|未见 / 0|\n|[3d-new-era-ai](https://github.com/3dneweraai/3d-new-era-ai)|416 (+10)|61 (+1)|9→9|4→4|48/2|1/10|v3.13.1 / 14|\n|[ari](https://github.com/nichochar/ari)|430 (0)|29 (0)|0→0|0→0|0/0|0/0|未见 / 0|",
+      "两次均取滚动 7 日默认分支前 100 次提交，作者按关联账号去重，可能含机器人。Issue、PR 为 7 日内更新的前 100 条合计样本，* 表示触顶。开关是当前状态，不能据此计算解决率。发行取最近 30 条，计数含预发布。",
+      "**社区与版本**　PixelRAG 的 PR 开/关从 7/1 变为 6/4，Voicebox 从 3/29 变为 4/20。滚动窗口会移出旧记录。十项最新正式版与发布样本数均未变，默认分支新功能不保证已发布。",
+      "**阶段判断**　Bento、HyperFrames、PixelRAG、OpenPencil 有新增开发活动。Voicebox、InkOS、3D New Era AI 近 7 日仍有提交，本次未见新增。Oh Sheet、ResearchClawBench、ari 近 7 日均无提交。连续样本不足，十项趋势暂记数据不足，不能据此认定停滞。",
+      "**评分复核**　新增内容集中于编辑队列、渲染检查、截图裁剪和定位修复，尚无可复现效果对比支持调整六维评分。全部维持首期评级。"
+    ],
+    "5": [
+      "## 2026-12-18-tracking · 排队与执行分开计时",
+      "[open-pencil](https://github.com/open-pencil/open-pencil/commit/c67206c77864d0c4cf45d5852e217cc20943f676) 的同文档编辑按顺序执行。旧逻辑把排队耗时也算进调用限时，新提交改为轮到当前智能体编辑时开始计时。可借鉴的做法是分别记录排队与执行耗时，另设队列等待上限。",
+      "[bento](https://github.com/lhz56/bento/commit/0fc5f0acfd3e9025d07dee6fdec5ecdaacdcbc51) 用编辑器挂载通知替代限时轮询，避免加载慢时错过引用行。[hyperframes](https://github.com/heygen-com/hyperframes/commit/83a33512d69663c8d23113e981668135b90a13c4) 把高开销动画循环和实际检测到的场景启动卡顿纳入错误检查。",
+      "[PixelRAG](https://github.com/StarTrail-org/PixelRAG/commit/a534b86cbbdd20a1bcb735e3bd74a1d3d64594a9) 增加 pixelshot crop，将截图裁剪放在工具自己的 Python 环境里，减少系统 Python 找不到 Pillow 的问题。以上为官方提交记录与代码变更调研，未实机验证。"
+    ]
+  },
+  "projects": [
+    {
+      "id": 1451783733,
+      "repo": "lhz56/bento",
+      "what": "把一个问题变成能逐行运行的动画课",
+      "cat": "交互教育",
+      "stars": 380,
+      "forks": 33
+    },
+    {
+      "id": 1203287184,
+      "repo": "Oh-Sheet-Team/oh-sheet",
+      "what": "从录音提取音符，生成可以打印的钢琴谱",
+      "cat": "音乐制作",
+      "stars": 422,
+      "forks": 37
+    },
+    {
+      "id": 1177402105,
+      "repo": "heygen-com/hyperframes",
+      "what": "把可编辑的网页动画渲染成视频",
+      "cat": "视频制作",
+      "stars": 109623,
+      "forks": 10207
+    },
+    {
+      "id": 1253138201,
+      "repo": "StarTrail-org/PixelRAG",
+      "what": "用截图索引找回带图表和版式的原始页面",
+      "cat": "视觉检索",
+      "stars": 11473,
+      "forks": 1039
+    },
+    {
+      "id": 1141782198,
+      "repo": "jamiepine/voicebox",
+      "what": "在桌面完成语音生成与多语言配音",
+      "cat": "本地语音",
+      "stars": 63088,
+      "forks": 8024
+    },
+    {
+      "id": 1168481509,
+      "repo": "open-pencil/open-pencil",
+      "what": "在可编辑画布上进行 AI 辅助设计",
+      "cat": "设计工具",
+      "stars": 10812,
+      "forks": 1185
+    },
+    {
+      "id": 1179413000,
+      "repo": "Narcooo/inkos",
+      "what": "管理长篇故事中的角色、记忆与修订",
+      "cat": "叙事创作",
+      "stars": 11792,
+      "forks": 2112
+    },
+    {
+      "id": 1185162676,
+      "repo": "InternScience/ResearchClawBench",
+      "what": "在给定工作区评估智能体的科研能力",
+      "cat": "科研评测",
+      "stars": 289,
+      "forks": 31
+    },
+    {
+      "id": 1368938383,
+      "repo": "3dneweraai/3d-new-era-ai",
+      "what": "让助手修改户型、家具与室内布局",
+      "cat": "空间设计",
+      "stars": 416,
+      "forks": 61
+    },
+    {
+      "id": 1424539377,
+      "repo": "nichochar/ari",
+      "what": "用摄像头让导师看到纸上的解题过程",
+      "cat": "交互教育",
+      "stars": 430,
+      "forks": 29
+    }
+  ]
+}
