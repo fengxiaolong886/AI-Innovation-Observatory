@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-01",
+  "kind": "monthly",
+  "pages": {
+    "1": [
+      "**2027-01-01-monthly · 12 月与第四季度复盘**　[open-pencil](https://github.com/open-pencil/open-pencil/commit/7fffe2d0d2861e625bcbb21a75e829ba0b5e2e1b) 拒绝保存无法重新打开的文件，[PixelRAG](https://github.com/StarTrail-org/PixelRAG/commit/0abf77c5304fed4a84ceb9835b04f7867d7a7a5d) 防止索引重建时读回自己的产物。建议把“能否重开、重跑”加入个人项目验收。样本不足以判断全行业热度。"
+    ],
+    "6": [
+      "## 2027-01-01-monthly · 2026 年 12 月观察",
+      "本期选取六个已有档案。按北京时间检查第四季度 GitHub 默认分支提交，每库最多取期末前 100 条。观察站从 12 月 17 日才有快照，提交可追溯，历史 Star 不倒推。以下为静态研究，未实机验证。",
+      "**共用架构 · 在写入边界检查结果。** 12 月 31 日 [open-pencil](https://github.com/open-pencil/open-pencil/commit/7fffe2d0d2861e625bcbb21a75e829ba0b5e2e1b) 增加保存前的可重开检查。12 月 26 日 [PixelRAG](https://github.com/StarTrail-org/PixelRAG/commit/0abf77c5304fed4a84ceb9835b04f7867d7a7a5d) 排除本地重建时生成的图块。一个防止写坏文件，一个防止下一轮重复摄入。两例都提示开发者把输入、产物和验收规则分开。",
+      "**使用门槛 · 减少用户排查环境差异的次数。** [hyperframes](https://github.com/heygen-com/hyperframes/commit/55c9292a833dfe36bfc8c906b252c5450185b479) 修复 Windows 连续写入多个文件时预览漏报的问题，[bento](https://github.com/lhz56/bento/commit/ea36efba1598a72cd2136637889d5b5e4ff360e9) 修正把访问服务器的命令行工具画成服务器的误判。前者影响预览，后者影响新手读图。尚无用户耗时数据，无法量化节省了多少时间。",
+      "## 2026 年第四季度复盘",
+      "**新应用线索 · 把一次问答留下来继续用。** [ari](https://github.com/nichochar/ari/commit/a0bbbd2db0e244b63813eb3798eb8566cb936e72) 在 11 月加入课程卡片与可调学习区，[PixelRAG](https://github.com/StarTrail-org/PixelRAG/commit/263b83134d18a2f100c8c80bb1eef063990fdef3) 同月加入站点页面发现与建索引。前者整理学习过程，后者整理资料来源。结合 PixelRAG 的[10 月容器化服务](https://github.com/StarTrail-org/PixelRAG/commit/5f2dca2e4188a7e1c7c191453a30241ae20d2050)，可以尝试让每张课程卡保留可追查的原始截图。两个项目没有已核实的直接集成。",
+      "**降温证据不足。** [oh-sheet](https://github.com/Oh-Sheet-Team/oh-sheet) 第四季度默认分支查询未见提交，[ari](https://github.com/nichochar/ari) 季内 38 条提交中最后一条在 11 月 20 日。可确认的只是 12 月默认分支未见更新。缺少完整季度的关注度、使用量和其他分支数据，无法断言音乐转谱或纸笔教学需求下降。",
+      "**待验证机会 · 可复查的图解课。** 参考 [bento](https://github.com/lhz56/bento) 的运行轨迹与 [PixelRAG](https://github.com/StarTrail-org/PixelRAG) 的页面定位，选 10 道带图例的题，对照纯文字检索和截图检索。记录原图进入前五的次数、错误引用数和耗时，再重建两次索引检查重复项。只有找回率提高且错误引用没有增加，才值得扩到整本教材。"
+    ]
+  },
+  "projects": [
+    {
+      "repo": "lhz56/bento",
+      "id": 1451783733,
+      "cat": "交互教育",
+      "what": "把一个问题变成能逐行运行的动画课",
+      "stars": 400
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "id": 1177402105,
+      "cat": "视频制作",
+      "what": "把可编辑的网页动画渲染成视频",
+      "stars": 117621
+    },
+    {
+      "repo": "StarTrail-org/PixelRAG",
+      "id": 1253138201,
+      "cat": "视觉检索",
+      "what": "用截图索引找回带图表和版式的原始页面",
+      "stars": 11485
+    },
+    {
+      "repo": "open-pencil/open-pencil",
+      "id": 1168481509,
+      "cat": "设计工具",
+      "what": "在可编辑画布上进行 AI 辅助设计",
+      "stars": 11889
+    },
+    {
+      "repo": "Oh-Sheet-Team/oh-sheet",
+      "id": 1203287184,
+      "cat": "音乐制作",
+      "what": "从录音提取音符，生成可以打印的钢琴谱",
+      "stars": 426
+    },
+    {
+      "repo": "nichochar/ari",
+      "id": 1424539377,
+      "cat": "交互教育",
+      "what": "用摄像头让导师看到纸上的解题过程",
+      "stars": 432
+    }
+  ]
+}
